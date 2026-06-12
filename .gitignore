@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+out/
+.env
+.env.local
+pedidos.db
+*.log
+.DS_Store
+src/server/credentials.json
+.superpowers/
+.eslintcache

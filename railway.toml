@@ -1,0 +1,7 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "node src/server/start.js"
+healthcheckPath = "/api/health"
+restartPolicyType = "ON_FAILURE"
